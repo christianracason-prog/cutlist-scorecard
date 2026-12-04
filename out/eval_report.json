@@ -1,0 +1,120 @@
+{
+ "run_at": "2026-12-04T07:17:29+00:00",
+ "passed": true,
+ "rule_pass": 9,
+ "judge_pass": 8,
+ "total": 9,
+ "judged": 8,
+ "rows": [
+  {
+   "item": "P102",
+   "rule_failures": [],
+   "judge": {
+    "grounded": true,
+    "specific": true,
+    "respectful": true,
+    "one_clear_check": true,
+    "human": true,
+    "reason": "The 85% target for next week rests on about 3 jobs a week, so one missed job decides whether Grace hits it."
+   },
+   "judge_pass": true
+  },
+  {
+   "item": "P130",
+   "rule_failures": [],
+   "judge": {
+    "grounded": true,
+    "specific": true,
+    "respectful": true,
+    "one_clear_check": true,
+    "human": true,
+    "reason": "The brief says twice that the data doesn't explain the misses, which reads a little templated, and a one-week pass rate will be noisy on only a few jobs."
+   },
+   "judge_pass": true
+  },
+  {
+   "item": "P110",
+   "rule_failures": [],
+   "judge": {
+    "grounded": true,
+    "specific": true,
+    "respectful": true,
+    "one_clear_check": true,
+    "human": true,
+    "reason": "Saying a missed check-in leaves the customer unsure the job has started goes slightly beyond the context, which only says the check-in lets the customer know the Pro is there."
+   },
+   "judge_pass": true
+  },
+  {
+   "item": "P117",
+   "rule_failures": [],
+   "judge": {
+    "grounded": true,
+    "specific": true,
+    "respectful": true,
+    "one_clear_check": true,
+    "human": true,
+    "reason": "Weakest point: the brief gives Communicate problems' 55% pass rate but never connects it to the late-arrival updates it asks Tom to agree to, so that line reads as a loose fact."
+   },
+   "judge_pass": true
+  },
+  {
+   "item": "P119",
+   "rule_failures": [],
+   "judge": {
+    "grounded": true,
+    "specific": true,
+    "respectful": true,
+    "one_clear_check": true,
+    "human": true,
+    "reason": "The weekly 87% target is hard to read from only about 3 scored jobs a week (13 over 4 weeks), so one week's pass rate will be noisy."
+   },
+   "judge_pass": true
+  },
+  {
+   "item": "P150",
+   "rule_failures": [],
+   "judge": {
+    "grounded": true,
+    "specific": true,
+    "respectful": true,
+    "one_clear_check": true,
+    "human": true,
+    "reason": "The weekly check targets 89% from 55%, which is a big jump to expect in one week when Ben averages about 3 scored jobs a week."
+   },
+   "judge_pass": true
+  },
+  {
+   "item": "P144",
+   "rule_failures": [],
+   "judge": {
+    "grounded": true,
+    "specific": true,
+    "respectful": true,
+    "one_clear_check": true,
+    "human": true,
+    "reason": "The check asks Priya to go from 67% to the 89% network rate in a single week, which is a big jump to measure on a small number of jobs."
+   },
+   "judge_pass": true
+  },
+  {
+   "item": "P142",
+   "rule_failures": [],
+   "judge": {
+    "grounded": true,
+    "specific": true,
+    "respectful": true,
+    "one_clear_check": true,
+    "human": true,
+    "reason": "With only about 4 jobs a week, one week's pass rate is a noisy way to judge progress toward the 78% target."
+   },
+   "judge_pass": true
+  },
+  {
+   "item": "leadership",
+   "rule_failures": [],
+   "judge": null,
+   "judge_pass": null
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+# Weekly Cut List run: data -> score -> flag -> briefs (Claude) -> evals.
+# Needs one repository secret: ANTHROPIC_API_KEY.
+name: weekly-cut-list
+on:
+  schedule:
+    - cron: "0 11 * * 1"      # Mondays, 11:00 UTC (5 AM Central)
+  workflow_dispatch: {}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: npm install -g @anthropic-ai/claude-code && pip install pytest
+      - run: bash run_all.sh
+        env: { ANTHROPIC_API_KEY: "${{ secrets.ANTHROPIC_API_KEY }}" }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: cut-list-output, path: out/ }

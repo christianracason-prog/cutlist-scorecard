@@ -1,0 +1,605 @@
+{
+ "as_of": "2026-12-04",
+ "pros": [
+  {
+   "id": "P100",
+   "name": "Kim Foster",
+   "market": "Austin",
+   "base": 0.859354170154471,
+   "weak": 2,
+   "penalty": 0.1654418559525623,
+   "drift": 0.03184977706864978,
+   "start": -12
+  },
+  {
+   "id": "P101",
+   "name": "Nina Garcia",
+   "market": "Dallas",
+   "base": 0.7958811197670577,
+   "weak": 4,
+   "penalty": 0.24285850079337898,
+   "drift": 0.03176654802596168,
+   "start": -90
+  },
+  {
+   "id": "P102",
+   "name": "Grace Bennett",
+   "market": "Atlanta",
+   "base": 0.8102278577811678,
+   "weak": 4,
+   "penalty": 0.19352249435308572,
+   "drift": 0.004588104478924127,
+   "start": -90
+  },
+  {
+   "id": "P103",
+   "name": "Ben Foster",
+   "market": "Orlando",
+   "base": 0.8946637762133256,
+   "weak": 2,
+   "penalty": 0.17409678262963763,
+   "drift": 0.028217651735376617,
+   "start": -90
+  },
+  {
+   "id": "P104",
+   "name": "Tom Garcia",
+   "market": "Charlotte",
+   "base": 0.9504001936910704,
+   "weak": 1,
+   "penalty": 0.14676882080704265,
+   "drift": 0.011996554661868632,
+   "start": -90
+  },
+  {
+   "id": "P105",
+   "name": "Ivy Reyes",
+   "market": "Austin",
+   "base": 0.9888867706782395,
+   "weak": 7,
+   "penalty": 0.1570141533927581,
+   "drift": 0.036372208576315276,
+   "start": -90
+  },
+  {
+   "id": "P106",
+   "name": "Luis Lopez",
+   "market": "Dallas",
+   "base": 0.9609102063053707,
+   "weak": 9,
+   "penalty": 0.14827032238351776,
+   "drift": -0.004956071996598013,
+   "start": -90
+  },
+  {
+   "id": "P107",
+   "name": "Tom Garcia",
+   "market": "Atlanta",
+   "base": 0.8380915224615713,
+   "weak": 4,
+   "penalty": 0.11527130091470435,
+   "drift": 0.01825968960710437,
+   "start": -90
+  },
+  {
+   "id": "P108",
+   "name": "Devon Huang",
+   "market": "Orlando",
+   "base": 0.8908661581107729,
+   "weak": 6,
+   "penalty": 0.17571105739207463,
+   "drift": 0.03491666910549644,
+   "start": -90
+  },
+  {
+   "id": "P109",
+   "name": "Noah Ellis",
+   "market": "Charlotte",
+   "base": 0.9803101882775641,
+   "weak": 1,
+   "penalty": 0.15713326254845367,
+   "drift": -0.03165742156400321,
+   "start": -90
+  },
+  {
+   "id": "P110",
+   "name": "Raj Price",
+   "market": "Austin",
+   "base": 0.7833250059186938,
+   "weak": 1,
+   "penalty": 0.2215673877053706,
+   "drift": -0.0156421720661059,
+   "start": -90
+  },
+  {
+   "id": "P111",
+   "name": "Grace Foster",
+   "market": "Dallas",
+   "base": 0.9285450172669192,
+   "weak": 3,
+   "penalty": 0.20068747133460044,
+   "drift": -0.0006754091223035985,
+   "start": -90
+  },
+  {
+   "id": "P112",
+   "name": "Sam Price",
+   "market": "Atlanta",
+   "base": 0.8292200394302502,
+   "weak": 0,
+   "penalty": 0.12060741372752627,
+   "drift": 0.02492240318643148,
+   "start": -18
+  },
+  {
+   "id": "P113",
+   "name": "Noah Boyd",
+   "market": "Orlando",
+   "base": 0.8792592604483059,
+   "weak": 3,
+   "penalty": 0.12732251865924615,
+   "drift": -0.005723422244411358,
+   "start": -90
+  },
+  {
+   "id": "P114",
+   "name": "Priya Moreno",
+   "market": "Charlotte",
+   "base": 0.8915473639632102,
+   "weak": 8,
+   "penalty": 0.2480140711345532,
+   "drift": -0.020319764181240256,
+   "start": -90
+  },
+  {
+   "id": "P115",
+   "name": "Erin Nguyen",
+   "market": "Austin",
+   "base": 0.9219114340125744,
+   "weak": 7,
+   "penalty": 0.2207011564904068,
+   "drift": -0.01845421026631609,
+   "start": -90
+  },
+  {
+   "id": "P116",
+   "name": "Maya Nguyen",
+   "market": "Dallas",
+   "base": 0.91921710315766,
+   "weak": 7,
+   "penalty": 0.1984772641528314,
+   "drift": 0.010760092025390104,
+   "start": -90
+  },
+  {
+   "id": "P117",
+   "name": "Tom Kim",
+   "market": "Atlanta",
+   "base": 0.8380685972939099,
+   "weak": 0,
+   "penalty": 0.15341537511532208,
+   "drift": 0.020524955802446128,
+   "start": -90
+  },
+  {
+   "id": "P118",
+   "name": "Alicia Moreno",
+   "market": "Orlando",
+   "base": 0.9808419019572623,
+   "weak": 5,
+   "penalty": 0.1795704759570076,
+   "drift": -0.030811492714353798,
+   "start": -90
+  },
+  {
+   "id": "P119",
+   "name": "Ben Moreno",
+   "market": "Charlotte",
+   "base": 0.8797628595586277,
+   "weak": 8,
+   "penalty": 0.19207836595291045,
+   "drift": -0.03379103202656236,
+   "start": -90
+  },
+  {
+   "id": "P120",
+   "name": "Alicia Shah",
+   "market": "Austin",
+   "base": 0.8929684600976535,
+   "weak": 4,
+   "penalty": 0.10311592247181779,
+   "drift": 0.03974305930950023,
+   "start": -90
+  },
+  {
+   "id": "P121",
+   "name": "Tara Lopez",
+   "market": "Dallas",
+   "base": 0.9262335372281177,
+   "weak": 3,
+   "penalty": 0.10509859809349746,
+   "drift": 0.0036346867228378168,
+   "start": -90
+  },
+  {
+   "id": "P122",
+   "name": "Eli Shah",
+   "market": "Atlanta",
+   "base": 0.9097579578669907,
+   "weak": 4,
+   "penalty": 0.21119152149291454,
+   "drift": 0.03034656758401085,
+   "start": -90
+  },
+  {
+   "id": "P123",
+   "name": "Luis Kim",
+   "market": "Orlando",
+   "base": 0.9899682367976266,
+   "weak": 2,
+   "penalty": 0.16206719221633292,
+   "drift": -0.022577959952534334,
+   "start": -90
+  },
+  {
+   "id": "P124",
+   "name": "Tara Shah",
+   "market": "Charlotte",
+   "base": 0.9501304689534208,
+   "weak": 4,
+   "penalty": 0.21671392160157354,
+   "drift": 0.02646895429228419,
+   "start": -6
+  },
+  {
+   "id": "P125",
+   "name": "Erin Ward",
+   "market": "Austin",
+   "base": 0.9519911058880942,
+   "weak": 3,
+   "penalty": 0.1466536356651265,
+   "drift": 0.01613060210685278,
+   "start": -90
+  },
+  {
+   "id": "P126",
+   "name": "Raj Boyd",
+   "market": "Dallas",
+   "base": 0.8263365227414926,
+   "weak": 2,
+   "penalty": 0.12440696531415424,
+   "drift": 0.026758957718305443,
+   "start": -90
+  },
+  {
+   "id": "P127",
+   "name": "Grace Garcia",
+   "market": "Atlanta",
+   "base": 0.8631713713090853,
+   "weak": 0,
+   "penalty": 0.13925046855051743,
+   "drift": 0.002710880256246453,
+   "start": -90
+  },
+  {
+   "id": "P128",
+   "name": "Victor Grant",
+   "market": "Orlando",
+   "base": 0.9249127017354353,
+   "weak": 0,
+   "penalty": 0.20560252556341288,
+   "drift": 0.016194802255583573,
+   "start": -90
+  },
+  {
+   "id": "P129",
+   "name": "Rosa Huang",
+   "market": "Charlotte",
+   "base": 0.9527346597951871,
+   "weak": 8,
+   "penalty": 0.14185483484168607,
+   "drift": 0.019486964941860342,
+   "start": -90
+  },
+  {
+   "id": "P130",
+   "name": "Zoe Huang",
+   "market": "Austin",
+   "base": 0.7908794354162242,
+   "weak": 4,
+   "penalty": 0.19578346027280769,
+   "drift": -0.015801470320210117,
+   "start": -90
+  },
+  {
+   "id": "P131",
+   "name": "Tom Bennett",
+   "market": "Dallas",
+   "base": 0.8512723672974656,
+   "weak": 7,
+   "penalty": 0.22986948027958026,
+   "drift": -0.016931636559746954,
+   "start": -90
+  },
+  {
+   "id": "P132",
+   "name": "Erin Ellis",
+   "market": "Atlanta",
+   "base": 0.8540188192950358,
+   "weak": 8,
+   "penalty": 0.10715669309406578,
+   "drift": 0.019114945136399133,
+   "start": -90
+  },
+  {
+   "id": "P133",
+   "name": "Chloe Foster",
+   "market": "Orlando",
+   "base": 0.9777593326541195,
+   "weak": 4,
+   "penalty": 0.11601133115451862,
+   "drift": 0.02735673600997403,
+   "start": -90
+  },
+  {
+   "id": "P134",
+   "name": "Victor Shah",
+   "market": "Charlotte",
+   "base": 0.9147778721646191,
+   "weak": 2,
+   "penalty": 0.15270652917112165,
+   "drift": -0.024297964014808732,
+   "start": -90
+  },
+  {
+   "id": "P135",
+   "name": "Hannah Foster",
+   "market": "Austin",
+   "base": 0.8704703730177293,
+   "weak": 8,
+   "penalty": 0.24928230320231853,
+   "drift": 0.02618498470796463,
+   "start": -90
+  },
+  {
+   "id": "P136",
+   "name": "Alicia Okafor",
+   "market": "Dallas",
+   "base": 0.9289291824964123,
+   "weak": 5,
+   "penalty": 0.18121868338680258,
+   "drift": 0.008788232596996171,
+   "start": -8
+  },
+  {
+   "id": "P137",
+   "name": "Chloe Ward",
+   "market": "Atlanta",
+   "base": 0.9180426020035433,
+   "weak": 9,
+   "penalty": 0.18900978023885065,
+   "drift": -0.018259332047705596,
+   "start": -90
+  },
+  {
+   "id": "P138",
+   "name": "Erin Lane",
+   "market": "Orlando",
+   "base": 0.9734119878351912,
+   "weak": 5,
+   "penalty": 0.12542360301161243,
+   "drift": -0.0241550373964958,
+   "start": -90
+  },
+  {
+   "id": "P139",
+   "name": "Tara Ellis",
+   "market": "Charlotte",
+   "base": 0.9404745687830458,
+   "weak": 0,
+   "penalty": 0.11881324455815048,
+   "drift": -0.02008913148268187,
+   "start": -90
+  },
+  {
+   "id": "P140",
+   "name": "Ivy Kim",
+   "market": "Austin",
+   "base": 0.9150944275317963,
+   "weak": 1,
+   "penalty": 0.1313652314318881,
+   "drift": -0.010950756314321426,
+   "start": -90
+  },
+  {
+   "id": "P141",
+   "name": "Eli Nguyen",
+   "market": "Dallas",
+   "base": 0.9572408325466323,
+   "weak": 3,
+   "penalty": 0.11262909502100442,
+   "drift": 0.022189597306299894,
+   "start": -90
+  },
+  {
+   "id": "P142",
+   "name": "Victor Patel",
+   "market": "Atlanta",
+   "base": 0.8835917988225159,
+   "weak": 1,
+   "penalty": 0.10585601830847068,
+   "drift": -0.036672582284687255,
+   "start": -90
+  },
+  {
+   "id": "P143",
+   "name": "Noah Huang",
+   "market": "Orlando",
+   "base": 0.8993269846515131,
+   "weak": 7,
+   "penalty": 0.139120999797287,
+   "drift": -0.03503123554589367,
+   "start": -90
+  },
+  {
+   "id": "P144",
+   "name": "Priya Okafor",
+   "market": "Charlotte",
+   "base": 0.9120844335373066,
+   "weak": 6,
+   "penalty": 0.2490685081313454,
+   "drift": -0.013402797482799657,
+   "start": -90
+  },
+  {
+   "id": "P145",
+   "name": "Chloe Hart",
+   "market": "Austin",
+   "base": 0.9001826708559844,
+   "weak": 5,
+   "penalty": 0.1401326433031227,
+   "drift": 0.006903352159387541,
+   "start": -90
+  },
+  {
+   "id": "P146",
+   "name": "Jamal Garcia",
+   "market": "Dallas",
+   "base": 0.9678498460372048,
+   "weak": 7,
+   "penalty": 0.1495610672324386,
+   "drift": -0.0046911665209611545,
+   "start": -90
+  },
+  {
+   "id": "P147",
+   "name": "Eli Brooks",
+   "market": "Atlanta",
+   "base": 0.9187655512163619,
+   "weak": 8,
+   "penalty": 0.1684991788957516,
+   "drift": 0.011415018431374628,
+   "start": -90
+  },
+  {
+   "id": "P148",
+   "name": "Gabe Patel",
+   "market": "Orlando",
+   "base": 0.9683577423151659,
+   "weak": 1,
+   "penalty": 0.15363485277327166,
+   "drift": 0.03746781875338338,
+   "start": -17
+  },
+  {
+   "id": "P149",
+   "name": "Paul Brooks",
+   "market": "Charlotte",
+   "base": 0.8332516228301526,
+   "weak": 0,
+   "penalty": 0.12364102302931286,
+   "drift": -0.010453340206069051,
+   "start": -90
+  },
+  {
+   "id": "P150",
+   "name": "Ben Nguyen",
+   "market": "Austin",
+   "base": 0.8193624180814983,
+   "weak": 2,
+   "penalty": 0.1272572290554263,
+   "drift": -0.03166299651879229,
+   "start": -90
+  },
+  {
+   "id": "P151",
+   "name": "Hannah Bennett",
+   "market": "Dallas",
+   "base": 0.8905837083573284,
+   "weak": 6,
+   "penalty": 0.24215264906414866,
+   "drift": 0.01091363700407932,
+   "start": -90
+  },
+  {
+   "id": "P152",
+   "name": "Grace Reyes",
+   "market": "Atlanta",
+   "base": 0.886886799883332,
+   "weak": 0,
+   "penalty": 0.12273895764331783,
+   "drift": 0.024236697912198207,
+   "start": -90
+  },
+  {
+   "id": "P153",
+   "name": "Grace Cole",
+   "market": "Orlando",
+   "base": 0.9370142305022865,
+   "weak": 4,
+   "penalty": 0.20895705672778103,
+   "drift": 0.011498824913408959,
+   "start": -90
+  },
+  {
+   "id": "P154",
+   "name": "Zoe Kim",
+   "market": "Charlotte",
+   "base": 0.9715301438237492,
+   "weak": 7,
+   "penalty": 0.10726014950893586,
+   "drift": 0.02468212235709255,
+   "start": -90
+  },
+  {
+   "id": "P155",
+   "name": "Alicia Foster",
+   "market": "Austin",
+   "base": 0.9791445767613202,
+   "weak": 7,
+   "penalty": 0.2416437747315327,
+   "drift": -0.01521269717675482,
+   "start": -90
+  },
+  {
+   "id": "P156",
+   "name": "Luis Brooks",
+   "market": "Dallas",
+   "base": 0.9539200526209048,
+   "weak": 9,
+   "penalty": 0.154586392409191,
+   "drift": 0.01697359365552222,
+   "start": -90
+  },
+  {
+   "id": "P157",
+   "name": "Maya Huang",
+   "market": "Atlanta",
+   "base": 0.8926014722004678,
+   "weak": 1,
+   "penalty": 0.20702079434876197,
+   "drift": 0.0015127710619571033,
+   "start": -90
+  },
+  {
+   "id": "P158",
+   "name": "Sam Bennett",
+   "market": "Orlando",
+   "base": 0.9782208461036653,
+   "weak": 8,
+   "penalty": 0.20316157043444,
+   "drift": -0.009556453124285281,
+   "start": -90
+  },
+  {
+   "id": "P159",
+   "name": "Rosa Schmidt",
+   "market": "Charlotte",
+   "base": 0.9717612271420376,
+   "weak": 6,
+   "penalty": 0.20400879109421133,
+   "drift": 0.017036314138081706,
+   "start": -90
+  }
+ ]
+}

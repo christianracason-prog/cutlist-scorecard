@@ -1,0 +1,229 @@
+{
+ "as_of": "2026-12-04",
+ "coaching": [
+  {
+   "pro": "P102",
+   "context": {
+    "pro": "Grace Bennett",
+    "market": "Atlanta",
+    "score": 75,
+    "tier": "Needs coaching",
+    "trend_points_vs_prior_4_weeks": -9.0,
+    "scored_jobs_last_4_weeks": 12,
+    "standard_to_work_on": {
+     "name": "Do the full scope",
+     "meaning": "Every requested area, every time, nothing skipped",
+     "pass_rate_percent": 42,
+     "network_pass_rate_percent": 89,
+     "market_pass_rate_percent": 85
+    },
+    "next_weakest": {
+     "name": "Leave it clean",
+     "pass_rate_percent": 50
+    }
+   },
+   "text": "Grace Bennett, Atlanta. Score 75 (down 9 points from the prior 4 weeks).\n\nThe standard to work on is Do the full scope. Over 12 scored jobs in the last 4 weeks, Grace passed it 42% of the time, against 85% in Atlanta and 89% across the network. The data doesn't show why requested areas are being missed.\n\nSay this: Ask Grace how they confirm every requested area before starting, and where items tend to get dropped. Agree on a quick end-of-job walk-through against the customer's request so nothing is skipped.\n\nCheck next week: Do the full scope pass rate, with a target of the Atlanta rate, 85%.",
+   "error": null
+  },
+  {
+   "pro": "P130",
+   "context": {
+    "pro": "Zoe Huang",
+    "market": "Austin",
+    "score": 75,
+    "tier": "Needs coaching",
+    "trend_points_vs_prior_4_weeks": null,
+    "scored_jobs_last_4_weeks": 14,
+    "standard_to_work_on": {
+     "name": "Show up in the window",
+     "meaning": "Arrive within the promised time, or update the customer before you're late",
+     "pass_rate_percent": 50,
+     "network_pass_rate_percent": 85,
+     "market_pass_rate_percent": 83
+    },
+    "next_weakest": {
+     "name": "Do no harm",
+     "pass_rate_percent": 57
+    }
+   },
+   "text": "Zoe Huang, Austin. Score 75 (no trend yet, since there is no prior four-week score to compare).\n\nAcross 14 scored jobs in the last four weeks, Zoe passed Show up in the window 50% of the time. That compares with 85% across the network and 83% in Austin. The data doesn't show why the misses happened.\n\nSay this: Ask Zoe what usually makes an arrival late, and listen before suggesting anything, because the data doesn't tell us. Then agree that when Zoe is running behind, they message the customer before the window closes. A message sent in time still counts as meeting the standard.\n\nCheck next week: Zoe's pass rate on Show up in the window, aiming for the Austin rate of 83%.",
+   "error": null
+  },
+  {
+   "pro": "P110",
+   "context": {
+    "pro": "Raj Price",
+    "market": "Austin",
+    "score": 78,
+    "tier": "Needs coaching",
+    "trend_points_vs_prior_4_weeks": 2.0,
+    "scored_jobs_last_4_weeks": 10,
+    "standard_to_work_on": {
+     "name": "Confirm before you start",
+     "meaning": "Check in through the app so the customer knows you're there",
+     "pass_rate_percent": 50,
+     "network_pass_rate_percent": 90,
+     "market_pass_rate_percent": 84
+    },
+    "next_weakest": {
+     "name": "Photo proof",
+     "pass_rate_percent": 60
+    }
+   },
+   "text": "Raj Price, Austin. Score 78 (up 2 points on the prior 4 weeks).\n\nAcross 10 scored jobs in the last 4 weeks, Raj passed Confirm before you start 50% of the time. The network rate is 90% and the Austin rate is 84%. The data doesn't show why check-ins are being missed.\n\nSay this: Ask Raj to walk you through what happens when they arrive at a job and where the app check-in fits, so you can see when it gets skipped. Explain that the app check-in is how the customer knows Raj has arrived, and that missing it can leave the customer unsure the job has started.\n\nCheck next week: Raj's Confirm before you start pass rate, aiming for the Austin rate of 84%.",
+   "error": null
+  },
+  {
+   "pro": "P117",
+   "context": {
+    "pro": "Tom Kim",
+    "market": "Atlanta",
+    "score": 78,
+    "tier": "Needs coaching",
+    "trend_points_vs_prior_4_weeks": -5.2,
+    "scored_jobs_last_4_weeks": 11,
+    "standard_to_work_on": {
+     "name": "Show up in the window",
+     "meaning": "Arrive within the promised time, or update the customer before you're late",
+     "pass_rate_percent": 55,
+     "network_pass_rate_percent": 85,
+     "market_pass_rate_percent": 78
+    },
+    "next_weakest": {
+     "name": "Communicate problems",
+     "pass_rate_percent": 55
+    }
+   },
+   "text": "Tom Kim, Atlanta. Score 78 (down 5 points from the prior 4 weeks).\n\nAcross 11 scored jobs in the last 4 weeks, Tom passed Show up in the window 55% of the time. The network rate is 85% and the Atlanta rate is 78%. Communicate problems is also at 55%. The data doesn't show why the misses happened.\n\nSay this: Ask Tom what gets in the way of arriving within the promised time, and whether the windows being promised are realistic. Agree that when Tom is running late, they will update the customer before the window ends.\n\nCheck next week: Tom's pass rate on Show up in the window, with a target of the Atlanta rate of 78%.",
+   "error": null
+  },
+  {
+   "pro": "P119",
+   "context": {
+    "pro": "Ben Moreno",
+    "market": "Charlotte",
+    "score": 78,
+    "tier": "Needs coaching",
+    "trend_points_vs_prior_4_weeks": -8.2,
+    "scored_jobs_last_4_weeks": 13,
+    "standard_to_work_on": {
+     "name": "Show up in the window",
+     "meaning": "Arrive within the promised time, or update the customer before you're late",
+     "pass_rate_percent": 69,
+     "network_pass_rate_percent": 85,
+     "market_pass_rate_percent": 87
+    },
+    "next_weakest": {
+     "name": "Meet the spec",
+     "pass_rate_percent": 69
+    }
+   },
+   "text": "Ben Moreno, Charlotte. Score 78 (down 8 points from the prior 4 weeks).\n\nAcross 13 scored jobs in the last 4 weeks, Ben passed \"Show up in the window\" 69% of the time. That compares with 85% across the network and 87% in Charlotte. The data doesn't show why Ben fell short.\n\nSay this: Ask Ben what is making arrivals slip past the promised time, and whether the windows customers are given are realistic. Then ask how they let customers know when they're running late, because sending an update before being late also meets this standard.\n\nCheck next week: Ben's pass rate on \"Show up in the window\", aiming for the Charlotte rate of 87%.",
+   "error": null
+  },
+  {
+   "pro": "P150",
+   "context": {
+    "pro": "Ben Nguyen",
+    "market": "Austin",
+    "score": 79,
+    "tier": "Needs coaching",
+    "trend_points_vs_prior_4_weeks": -0.1,
+    "scored_jobs_last_4_weeks": 11,
+    "standard_to_work_on": {
+     "name": "Do the full scope",
+     "meaning": "Every requested area, every time, nothing skipped",
+     "pass_rate_percent": 55,
+     "network_pass_rate_percent": 89,
+     "market_pass_rate_percent": 89
+    },
+    "next_weakest": {
+     "name": "Photo proof",
+     "pass_rate_percent": 64
+    }
+   },
+   "text": "Ben Nguyen, Austin. Score 79 (flat, down 0.1 points from the prior 4 weeks).\n\nBen passed Do the full scope on 55% of 11 scored jobs in the last 4 weeks. The network passes it 89% of the time. The data doesn't show which areas were missed or why.\n\nSay this: Ask Ben to walk through how they confirm every requested area before starting, so nothing gets skipped. Ask what gets in the way of finishing the full scope on every job. Then agree on a quick check against the request before leaving.\n\nCheck next week: Do the full scope pass rate, aiming for 89%, the Austin and network rate.",
+   "error": null
+  },
+  {
+   "pro": "P144",
+   "context": {
+    "pro": "Priya Okafor",
+    "market": "Charlotte",
+    "score": 80,
+    "tier": "Needs coaching",
+    "trend_points_vs_prior_4_weeks": -5.8,
+    "scored_jobs_last_4_weeks": 12,
+    "standard_to_work_on": {
+     "name": "Do the full scope",
+     "meaning": "Every requested area, every time, nothing skipped",
+     "pass_rate_percent": 67,
+     "network_pass_rate_percent": 89,
+     "market_pass_rate_percent": 89
+    },
+    "next_weakest": {
+     "name": "Photo proof",
+     "pass_rate_percent": 67
+    }
+   },
+   "text": "Priya Okafor, Charlotte. Score 80 (down 5.8 points from the prior 4 weeks).\n\nOver 12 scored jobs in the last 4 weeks, Priya's weakest standard is Do the full scope. Priya passed it 67% of the time, against 89% for the network and for Charlotte. The data doesn't show which areas were missed or why.\n\nSay this: Ask Priya how they confirm every requested area before starting a job, so nothing gets skipped. Then ask what gets in the way when an area is left undone, and agree on a quick check against the customer's request before leaving.\n\nCheck next week: Priya's pass rate on Do the full scope, with a target of 89%, the Charlotte and network rate.",
+   "error": null
+  },
+  {
+   "pro": "P142",
+   "context": {
+    "pro": "Victor Patel",
+    "market": "Atlanta",
+    "score": 81,
+    "tier": "Needs coaching",
+    "trend_points_vs_prior_4_weeks": -1.6,
+    "scored_jobs_last_4_weeks": 15,
+    "standard_to_work_on": {
+     "name": "Show up in the window",
+     "meaning": "Arrive within the promised time, or update the customer before you're late",
+     "pass_rate_percent": 67,
+     "network_pass_rate_percent": 85,
+     "market_pass_rate_percent": 78
+    },
+    "next_weakest": {
+     "name": "Confirm before you start",
+     "pass_rate_percent": 67
+    }
+   },
+   "text": "Victor Patel, Atlanta. Score 81 (down 1.6 points from the prior 4 weeks).\n\nAcross 15 scored jobs in the last 4 weeks, Victor passed Show up in the window 67% of the time. That compares with 78% in Atlanta and 85% across the network. The data doesn't show why the misses happened. Confirm before you start is also at 67%, but start with arrivals.\n\nSay this: Ask Victor what usually makes arrivals slip, and listen before suggesting fixes. Remind them that a message to the customer before the window passes still meets the standard, so a running-late update counts even when the arrival time can't be saved.\n\nCheck next week: Victor's Show up in the window pass rate, with a target of Atlanta's 78%.",
+   "error": null
+  }
+ ],
+ "leadership": {
+  "context": {
+   "network_score": 88.5,
+   "total_pros": 60,
+   "pros_gold": 9,
+   "pros_green": 24,
+   "pros_needs_coaching": 24,
+   "pros_not_enough_data": 3,
+   "network_pass_rates_percent": {
+    "Show up in the window": 85,
+    "Confirm before you start": 90,
+    "Do the full scope": 89,
+    "Meet the spec": 90,
+    "Leave it clean": 90,
+    "Do no harm": 93,
+    "Photo proof": 85,
+    "Respect the property": 90,
+    "Communicate problems": 84,
+    "Close it out": 90
+   },
+   "repeat_revenue_at_risk_dollars": 7829,
+   "repeat_revenue_at_risk_by_market": {
+    "Austin": 1518,
+    "Dallas": 1725,
+    "Atlanta": 1845,
+    "Orlando": 1340,
+    "Charlotte": 1402
+   },
+   "assumed_repeat_value_per_rebooking_customer": 480
+  },
+  "text": "The network scored 88.5 this week across 60 Pros: 9 Gold, 24 Green, 24 Needs Coaching, and 3 without enough data to score. The standard the network struggles with most is Communicate problems, with an 84% pass rate. Show up in the window and Photo proof are close behind at 85%. Total repeat revenue at risk is $7,829. Atlanta is most exposed at $1,845, ahead of Dallas at $1,725. These figures rest on an assumed $480 value per rebooking customer, not on actual spend. First this week, start coaching the 24 Needs Coaching Pros on communicating problems, beginning in Atlanta, where the most repeat revenue is at stake."
+ }
+}

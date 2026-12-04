@@ -1,0 +1,81 @@
+[
+ {
+  "job": "T42",
+  "service": "Mow + edge",
+  "start": 15,
+  "pro": "P144",
+  "customer": "Chloe Foster",
+  "risk": 1.4,
+  "reasons": [
+   "Pro is in Needs coaching",
+   "running 24 min behind",
+   "score slipping"
+  ],
+  "action": "Nudge the Pro"
+ },
+ {
+  "job": "T28",
+  "service": "Leaf cleanup",
+  "start": 15,
+  "pro": "P102",
+  "customer": "Omar Price",
+  "risk": 1.2,
+  "reasons": [
+   "Pro is in Needs coaching",
+   "score slipping"
+  ],
+  "action": "Nudge the Pro"
+ },
+ {
+  "job": "T4",
+  "service": "Mow + edge",
+  "start": 14,
+  "pro": "P149",
+  "customer": "Jamal Bennett",
+  "risk": 1.08,
+  "reasons": [
+   "Pro is in Needs coaching",
+   "first-time customer"
+  ],
+  "action": "Text customer"
+ },
+ {
+  "job": "T2",
+  "service": "Hedge trimming",
+  "start": 15,
+  "pro": "P144",
+  "customer": "Kim Foster",
+  "risk": 1.0,
+  "reasons": [
+   "Pro is in Needs coaching",
+   "score slipping"
+  ],
+  "action": "Nudge the Pro"
+ },
+ {
+  "job": "T6",
+  "service": "Leaf cleanup",
+  "start": 14,
+  "pro": "P114",
+  "customer": "Priya Patel",
+  "risk": 0.96,
+  "reasons": [
+   "Pro is in Needs coaching",
+   "score slipping"
+  ],
+  "action": "Nudge the Pro"
+ },
+ {
+  "job": "T21",
+  "service": "Lawn mowing",
+  "start": 15,
+  "pro": "P143",
+  "customer": "Zoe Price",
+  "risk": 0.95,
+  "reasons": [
+   "Pro is in Needs coaching",
+   "score slipping"
+  ],
+  "action": "Nudge the Pro"
+ }
+]
